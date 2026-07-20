@@ -1,0 +1,401 @@
+/* ==========================================
+   RESET
+========================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background:#0f172a;
+    color:#ffffff;
+    line-height:1.6;
+}
+
+/* ==========================================
+   HEADER
+========================================== */
+
+header{
+    position:sticky;
+    top:0;
+    width:100%;
+    background:#111827;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 8%;
+    z-index:1000;
+    box-shadow:0 4px 15px rgba(0,0,0,.35);
+}
+
+.logo{
+    color:#38bdf8;
+    font-size:32px;
+    font-weight:bold;
+}
+
+nav{
+    display:flex;
+    gap:30px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    transition:.3s;
+    position:relative;
+}
+
+nav a:hover,
+nav a.active{
+    color:#38bdf8;
+}
+
+nav a::after{
+    content:"";
+    position:absolute;
+    left:0;
+    bottom:-6px;
+    width:0;
+    height:2px;
+    background:#38bdf8;
+    transition:.3s;
+}
+
+nav a:hover::after,
+nav a.active::after{
+    width:100%;
+}
+
+/* ==========================================
+   CONTACT HERO
+========================================== */
+
+.contact-hero{
+    width:90%;
+    max-width:900px;
+    margin:80px auto 60px;
+    text-align:center;
+}
+
+.contact-hero h2{
+    color:#38bdf8;
+    font-size:48px;
+    margin-bottom:20px;
+}
+
+.contact-hero p{
+    color:#cbd5e1;
+    font-size:19px;
+}
+
+/* ==========================================
+   CONTACT CONTAINER
+========================================== */
+
+.contact-container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+    display:grid;
+    grid-template-columns:1fr 1.5fr;
+    gap:50px;
+    padding-bottom:80px;
+}
+
+/* ==========================================
+   CONTACT INFO
+========================================== */
+
+.contact-info h3,
+.contact-form h3{
+    color:#38bdf8;
+    font-size:30px;
+    margin-bottom:25px;
+}
+
+.info-box{
+    background:#1e293b;
+    padding:25px;
+    border-radius:12px;
+    margin-bottom:20px;
+    border:1px solid transparent;
+    transition:.3s;
+}
+
+.info-box:hover{
+    border-color:#38bdf8;
+    transform:translateY(-5px);
+}
+
+.info-box h4{
+    color:#38bdf8;
+    margin-bottom:10px;
+}
+
+.info-box p{
+    color:#cbd5e1;
+}
+
+/* ==========================================
+   FORM
+========================================== */
+
+.contact-form{
+    background:#1e293b;
+    padding:35px;
+    border-radius:15px;
+}
+
+form{
+    display:flex;
+    flex-direction:column;
+}
+
+input,
+textarea{
+    background:#0f172a;
+    color:white;
+    border:1px solid #334155;
+    padding:15px;
+    margin-bottom:20px;
+    border-radius:10px;
+    font-size:16px;
+}
+
+input:focus,
+textarea:focus{
+    outline:none;
+    border-color:#38bdf8;
+}
+
+textarea{
+    resize:vertical;
+    min-height:160px;
+}
+
+button{
+    background:#38bdf8;
+    color:#0f172a;
+    border:none;
+    padding:15px;
+    border-radius:10px;
+    cursor:pointer;
+    font-size:17px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+button:hover{
+    background:white;
+    transform:translateY(-3px);
+}
+
+/* ==========================================
+   FOOTER
+========================================== */
+
+footer{
+    background:#111827;
+    color:#94a3b8;
+    text-align:center;
+    padding:30px;
+    margin-top:80px;
+    border-top:1px solid rgba(255,255,255,.08);
+}
+
+footer p{
+    font-size:15px;
+    letter-spacing:1px;
+}
+
+/* ==========================================
+   SCROLLBAR
+========================================== */
+
+::-webkit-scrollbar{
+    width:10px;
+}
+
+::-webkit-scrollbar-track{
+    background:#0f172a;
+}
+
+::-webkit-scrollbar-thumb{
+    background:#38bdf8;
+    border-radius:20px;
+}
+
+::-webkit-scrollbar-thumb:hover{
+    background:#0ea5e9;
+}
+
+/* ==========================================
+   ANIMATIONS
+========================================== */
+
+@keyframes fadeIn{
+
+    from{
+        opacity:0;
+        transform:translateY(40px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+
+}
+
+.contact-hero{
+    animation:fadeIn .8s ease;
+}
+
+.contact-info{
+    animation:fadeIn 1s ease;
+}
+
+.contact-form{
+    animation:fadeIn 1.2s ease;
+}
+
+.info-box{
+    transition:.3s ease;
+}
+
+.info-box:hover{
+    transform:translateY(-8px);
+    box-shadow:0 12px 25px rgba(56,189,248,.20);
+}
+
+button:hover{
+    box-shadow:0 0 20px rgba(56,189,248,.35);
+}
+
+/* ==========================================
+   INPUT PLACEHOLDER
+========================================== */
+
+input::placeholder,
+textarea::placeholder{
+    color:#94a3b8;
+}
+
+/* ==========================================
+   TABLET
+========================================== */
+
+@media(max-width:992px){
+
+    header{
+        flex-direction:column;
+        gap:20px;
+        padding:20px;
+    }
+
+    nav{
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+
+    .contact-container{
+        grid-template-columns:1fr;
+        gap:40px;
+    }
+
+    .contact-hero h2{
+        font-size:40px;
+    }
+
+}
+
+/* ==========================================
+   MOBILE
+========================================== */
+
+@media(max-width:768px){
+
+    .logo{
+        font-size:26px;
+    }
+
+    nav{
+        gap:15px;
+    }
+
+    nav a{
+        font-size:15px;
+    }
+
+    .contact-hero{
+        margin:60px auto;
+    }
+
+    .contact-hero h2{
+        font-size:34px;
+    }
+
+    .contact-hero p{
+        font-size:17px;
+    }
+
+    .contact-form{
+        padding:25px;
+    }
+
+    input,
+    textarea{
+        font-size:15px;
+    }
+
+}
+
+/* ==========================================
+   SMALL MOBILE
+========================================== */
+
+@media(max-width:480px){
+
+    header{
+        padding:15px;
+    }
+
+    .logo{
+        font-size:22px;
+    }
+
+    .contact-hero h2{
+        font-size:30px;
+    }
+
+    .contact-hero p{
+        font-size:16px;
+    }
+
+    .contact-form{
+        padding:20px;
+    }
+
+    button{
+        width:100%;
+    }
+
+}
+
+/* ==========================================
+   SMOOTH TRANSITIONS
+========================================== */
+
+a,
+button,
+input,
+textarea,
+.info-box{
+    transition:.3s ease;
+}
+
