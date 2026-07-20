@@ -816,3 +816,1253 @@ section {
 
 
 }
+
+/* ==========================================
+   RESET
+========================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background:#0f172a;
+    color:#ffffff;
+    line-height:1.6;
+}
+
+/* ==========================================
+   HEADER
+========================================== */
+
+header{
+    position:sticky;
+    top:0;
+    width:100%;
+    background:#111827;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 8%;
+    z-index:1000;
+    box-shadow:0 4px 15px rgba(0,0,0,.35);
+}
+
+.logo{
+    color:#38bdf8;
+    font-size:32px;
+    font-weight:bold;
+}
+
+nav{
+    display:flex;
+    gap:30px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    transition:.3s;
+    position:relative;
+}
+
+nav a:hover,
+nav a.active{
+    color:#38bdf8;
+}
+
+nav a::after{
+    content:"";
+    position:absolute;
+    left:0;
+    bottom:-6px;
+    width:0;
+    height:2px;
+    background:#38bdf8;
+    transition:.3s;
+}
+
+nav a:hover::after,
+nav a.active::after{
+    width:100%;
+}
+
+/* ==========================================
+   ABOUT HERO
+========================================== */
+
+.about-hero{
+    width:90%;
+    max-width:1200px;
+    margin:80px auto;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:80px;
+}
+
+.about-image{
+    flex:1;
+    display:flex;
+    justify-content:center;
+}
+
+.about-image img{
+    width:350px;
+    height:350px;
+    object-fit:cover;
+    border-radius:50%;
+    border:5px solid #38bdf8;
+    box-shadow:0 0 30px rgba(56,189,248,.3);
+    transition:.4s;
+}
+
+.about-image img:hover{
+    transform:scale(1.05);
+}
+
+.about-text{
+    flex:1.5;
+}
+
+.about-text h2{
+    font-size:48px;
+    color:#38bdf8;
+    margin-bottom:25px;
+}
+
+.about-text p{
+    color:#cbd5e1;
+    font-size:18px;
+    margin-bottom:20px;
+    line-height:1.9;
+    text-align:justify;
+}
+
+/* ==========================================
+   QUALITIES
+========================================== */
+
+.qualities{
+    width:90%;
+    max-width:1200px;
+    margin:80px auto;
+}
+
+.qualities h2{
+    text-align:center;
+    color:#38bdf8;
+    font-size:42px;
+    margin-bottom:50px;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:30px;
+}
+
+.card{
+    background:#1e293b;
+    padding:30px;
+    border-radius:15px;
+    text-align:center;
+    transition:.3s;
+    border:1px solid transparent;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+    border-color:#38bdf8;
+    box-shadow:0 10px 25px rgba(56,189,248,.25);
+}
+
+.card h3{
+    color:#38bdf8;
+    margin-bottom:15px;
+}
+
+.card p{
+    color:#cbd5e1;
+}
+
+/* ==========================================
+   FOOTER
+========================================== */
+
+footer{
+    background:#111827;
+    color:#94a3b8;
+    text-align:center;
+    padding:30px;
+    margin-top:80px;
+    border-top:1px solid rgba(255,255,255,.08);
+}
+
+footer p{
+    font-size:15px;
+    letter-spacing:1px;
+}
+
+/* ==========================================
+   SCROLLBAR
+========================================== */
+
+::-webkit-scrollbar{
+    width:10px;
+}
+
+::-webkit-scrollbar-track{
+    background:#0f172a;
+}
+
+::-webkit-scrollbar-thumb{
+    background:#38bdf8;
+    border-radius:20px;
+}
+
+::-webkit-scrollbar-thumb:hover{
+    background:#0ea5e9;
+}
+
+/* ==========================================
+   ANIMATIONS
+========================================== */
+
+@keyframes fadeIn{
+
+    from{
+        opacity:0;
+        transform:translateY(40px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+
+}
+
+.about-hero{
+    animation:fadeIn 1s ease;
+}
+
+.card{
+    animation:fadeIn .8s ease;
+}
+
+@keyframes float{
+
+    0%{
+        transform:translateY(0px);
+    }
+
+    50%{
+        transform:translateY(-10px);
+    }
+
+    100%{
+        transform:translateY(0px);
+    }
+
+}
+
+.about-image img{
+    animation:float 5s ease-in-out infinite;
+}
+
+/* ==========================================
+   TABLET
+========================================== */
+
+@media(max-width:992px){
+
+header{
+
+    flex-direction:column;
+    gap:20px;
+    padding:20px;
+
+}
+
+nav{
+
+    flex-wrap:wrap;
+    justify-content:center;
+
+}
+
+.about-hero{
+
+    flex-direction:column;
+    text-align:center;
+    gap:50px;
+
+}
+
+.about-text{
+
+    width:100%;
+
+}
+
+.about-text p{
+
+    text-align:center;
+
+}
+
+.about-image img{
+
+    width:280px;
+    height:280px;
+
+}
+
+}
+
+/* ==========================================
+   MOBILE
+========================================== */
+
+@media(max-width:768px){
+
+.logo{
+
+    font-size:26px;
+
+}
+
+nav{
+
+    gap:15px;
+
+}
+
+nav a{
+
+    font-size:15px;
+
+}
+
+.about-text h2{
+
+    font-size:36px;
+
+}
+
+.about-text p{
+
+    font-size:17px;
+
+}
+
+.cards{
+
+    grid-template-columns:1fr;
+
+}
+
+.card{
+
+    padding:25px;
+
+}
+
+}
+
+/* ==========================================
+   SMALL MOBILE
+========================================== */
+
+@media(max-width:480px){
+
+header{
+
+    padding:15px;
+
+}
+
+.logo{
+
+    font-size:22px;
+
+}
+
+.about-image img{
+
+    width:220px;
+    height:220px;
+
+}
+
+.about-text h2{
+
+    font-size:30px;
+
+}
+
+.about-text p{
+
+    font-size:16px;
+
+}
+
+.qualities h2{
+
+    font-size:32px;
+
+}
+
+}
+
+/* ==========================================
+   SMOOTH TRANSITIONS
+========================================== */
+
+a,
+.card,
+img{
+
+    transition:.3s ease;
+
+}
+
+/* ==========================================
+   RESET
+========================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background:#0f172a;
+    color:#ffffff;
+    line-height:1.6;
+}
+
+/* ==========================================
+   HEADER
+========================================== */
+
+header{
+    position:sticky;
+    top:0;
+    width:100%;
+    background:#111827;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 8%;
+    z-index:1000;
+    box-shadow:0 4px 15px rgba(0,0,0,.35);
+}
+
+.logo{
+    color:#38bdf8;
+    font-size:32px;
+    font-weight:bold;
+}
+
+nav{
+    display:flex;
+    gap:30px;
+}
+
+nav a{
+    color:#fff;
+    text-decoration:none;
+    transition:.3s;
+    position:relative;
+}
+
+nav a:hover,
+nav a.active{
+    color:#38bdf8;
+}
+
+nav a::after{
+    content:"";
+    position:absolute;
+    left:0;
+    bottom:-6px;
+    width:0;
+    height:2px;
+    background:#38bdf8;
+    transition:.3s;
+}
+
+nav a:hover::after,
+nav a.active::after{
+    width:100%;
+}
+
+/* ==========================================
+   HERO
+========================================== */
+
+.skills-hero{
+    width:90%;
+    max-width:1000px;
+    margin:80px auto 60px;
+    text-align:center;
+}
+
+.skills-hero h2{
+    font-size:48px;
+    color:#38bdf8;
+    margin-bottom:20px;
+}
+
+.skills-hero p{
+    color:#cbd5e1;
+    font-size:19px;
+    max-width:700px;
+    margin:auto;
+}
+
+/* ==========================================
+   SKILLS GRID
+========================================== */
+
+.skills-grid{
+    width:90%;
+    max-width:1200px;
+    margin:0 auto 80px;
+
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:30px;
+}
+
+/* ==========================================
+   SKILL CARD
+========================================== */
+
+.card{
+
+    background:#1e293b;
+
+    border-radius:15px;
+
+    padding:35px;
+
+    text-align:center;
+
+    border:1px solid transparent;
+
+    transition:.35s;
+
+}
+
+.card:hover{
+
+    transform:translateY(-10px);
+
+    border-color:#38bdf8;
+
+    box-shadow:0 15px 35px rgba(56,189,248,.25);
+
+}
+
+.card h3{
+
+    color:#38bdf8;
+
+    font-size:24px;
+
+    margin-bottom:20px;
+
+}
+
+.card p{
+
+    color:#cbd5e1;
+
+    font-size:17px;
+
+    line-height:1.8;
+
+}
+
+/* ==========================================
+   EXTRA EFFECT
+========================================== */
+
+.card:nth-child(odd){
+
+    animation:float 6s ease-in-out infinite;
+
+}
+
+.card:nth-child(even){
+
+    animation:float 7s ease-in-out infinite;
+
+}
+
+@keyframes float{
+
+    0%{
+        transform:translateY(0);
+    }
+
+    50%{
+        transform:translateY(-8px);
+    }
+
+    100%{
+        transform:translateY(0);
+    }
+
+}
+
+/* ==========================================
+   FOOTER
+========================================== */
+
+footer{
+    background:#111827;
+    color:#94a3b8;
+    text-align:center;
+    padding:30px;
+    margin-top:80px;
+    border-top:1px solid rgba(255,255,255,.08);
+}
+
+footer p{
+    font-size:15px;
+    letter-spacing:1px;
+}
+
+/* ==========================================
+   SCROLLBAR
+========================================== */
+
+::-webkit-scrollbar{
+    width:10px;
+}
+
+::-webkit-scrollbar-track{
+    background:#0f172a;
+}
+
+::-webkit-scrollbar-thumb{
+    background:#38bdf8;
+    border-radius:20px;
+}
+
+::-webkit-scrollbar-thumb:hover{
+    background:#0ea5e9;
+}
+
+/* ==========================================
+   FADE-IN ANIMATION
+========================================== */
+
+@keyframes fadeIn{
+
+    from{
+        opacity:0;
+        transform:translateY(40px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+
+}
+
+.skills-hero{
+    animation:fadeIn .8s ease;
+}
+
+.card{
+    animation:fadeIn 1s ease;
+}
+
+/* ==========================================
+   HOVER EFFECTS
+========================================== */
+
+.card:hover h3{
+    color:#7dd3fc;
+}
+
+.card:hover p{
+    color:#ffffff;
+}
+
+/* ==========================================
+   TABLET
+========================================== */
+
+@media (max-width:992px){
+
+    header{
+        flex-direction:column;
+        gap:20px;
+        padding:20px;
+    }
+
+    nav{
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+
+    .skills-hero h2{
+        font-size:40px;
+    }
+
+    .skills-hero p{
+        font-size:18px;
+    }
+
+    .skills-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+}
+
+/* ==========================================
+   MOBILE
+========================================== */
+
+@media (max-width:768px){
+
+    .logo{
+        font-size:26px;
+    }
+
+    nav{
+        gap:15px;
+    }
+
+    nav a{
+        font-size:15px;
+    }
+
+    .skills-hero{
+        margin:60px auto;
+    }
+
+    .skills-hero h2{
+        font-size:34px;
+    }
+
+    .skills-hero p{
+        font-size:17px;
+    }
+
+    .skills-grid{
+        grid-template-columns:1fr;
+        gap:20px;
+    }
+
+    .card{
+        padding:25px;
+    }
+
+    .card h3{
+        font-size:22px;
+    }
+
+}
+
+/* ==========================================
+   SMALL MOBILE
+========================================== */
+
+@media (max-width:480px){
+
+    header{
+        padding:15px;
+    }
+
+    .logo{
+        font-size:22px;
+    }
+
+    .skills-hero h2{
+        font-size:30px;
+    }
+
+    .skills-hero p{
+        font-size:16px;
+    }
+
+    .card{
+        padding:20px;
+    }
+
+    .card h3{
+        font-size:20px;
+    }
+
+    .card p{
+        font-size:15px;
+    }
+
+}
+
+/* ==========================================
+   SMOOTH TRANSITIONS
+========================================== */
+
+a,
+.card{
+    transition:.3s ease;
+}
+
+/* ==========================================
+   RESET
+========================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background:#0f172a;
+    color:#ffffff;
+    line-height:1.6;
+}
+
+/* ==========================================
+   HEADER
+========================================== */
+
+header{
+    position:sticky;
+    top:0;
+    width:100%;
+    background:#111827;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 8%;
+    z-index:1000;
+    box-shadow:0 4px 15px rgba(0,0,0,.35);
+}
+
+.logo{
+    color:#38bdf8;
+    font-size:32px;
+    font-weight:bold;
+}
+
+nav{
+    display:flex;
+    gap:30px;
+}
+
+nav a{
+    color:#fff;
+    text-decoration:none;
+    transition:.3s;
+    position:relative;
+}
+
+nav a:hover,
+nav a.active{
+    color:#38bdf8;
+}
+
+nav a::after{
+    content:"";
+    position:absolute;
+    left:0;
+    bottom:-6px;
+    width:0;
+    height:2px;
+    background:#38bdf8;
+    transition:.3s;
+}
+
+nav a:hover::after,
+nav a.active::after{
+    width:100%;
+}
+
+/* ==========================================
+   HERO
+========================================== */
+
+.goals-hero{
+
+    width:90%;
+    max-width:900px;
+
+    margin:80px auto;
+
+    text-align:center;
+
+}
+
+.goals-hero h2{
+
+    font-size:48px;
+
+    color:#38bdf8;
+
+    margin-bottom:20px;
+
+}
+
+.goals-hero p{
+
+    color:#cbd5e1;
+
+    font-size:19px;
+
+    line-height:1.8;
+
+}
+
+/* ==========================================
+   GOAL CARDS
+========================================== */
+
+.goal-cards{
+
+    width:90%;
+    max-width:1200px;
+
+    margin:auto;
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+
+    gap:30px;
+
+}
+
+.card{
+
+    background:#1e293b;
+
+    padding:35px;
+
+    border-radius:15px;
+
+    text-align:center;
+
+    border:1px solid transparent;
+
+    transition:.35s;
+
+}
+
+.card:hover{
+
+    transform:translateY(-10px);
+
+    border-color:#38bdf8;
+
+    box-shadow:0 15px 30px rgba(56,189,248,.25);
+
+}
+
+.card h3{
+
+    color:#38bdf8;
+
+    margin-bottom:20px;
+
+    font-size:24px;
+
+}
+
+.card p{
+
+    color:#cbd5e1;
+
+    font-size:17px;
+
+    line-height:1.8;
+
+}
+
+/* ==========================================
+   QUOTE
+========================================== */
+
+.quote{
+
+    width:90%;
+
+    max-width:900px;
+
+    margin:90px auto;
+
+}
+
+.quote blockquote{
+
+    background:#111827;
+
+    border-left:5px solid #38bdf8;
+
+    padding:40px;
+
+    font-size:24px;
+
+    font-style:italic;
+
+    color:#ffffff;
+
+    border-radius:12px;
+
+    text-align:center;
+
+}
+
+/* ==========================================
+   FOOTER
+========================================== */
+
+footer{
+    background:#111827;
+    color:#94a3b8;
+    text-align:center;
+    padding:30px;
+    margin-top:80px;
+    border-top:1px solid rgba(255,255,255,.08);
+}
+
+footer p{
+    font-size:15px;
+    letter-spacing:1px;
+}
+
+/* ==========================================
+   SCROLLBAR
+========================================== */
+
+::-webkit-scrollbar{
+    width:10px;
+}
+
+::-webkit-scrollbar-track{
+    background:#0f172a;
+}
+
+::-webkit-scrollbar-thumb{
+    background:#38bdf8;
+    border-radius:20px;
+}
+
+::-webkit-scrollbar-thumb:hover{
+    background:#0ea5e9;
+}
+
+/* ==========================================
+   ANIMATIONS
+========================================== */
+
+@keyframes fadeIn{
+
+    from{
+        opacity:0;
+        transform:translateY(40px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+
+}
+
+.goals-hero{
+    animation:fadeIn .8s ease;
+}
+
+.card{
+    animation:fadeIn 1s ease;
+}
+
+.quote{
+    animation:fadeIn 1.2s ease;
+}
+
+@keyframes float{
+
+    0%{
+        transform:translateY(0);
+    }
+
+    50%{
+        transform:translateY(-8px);
+    }
+
+    100%{
+        transform:translateY(0);
+    }
+
+}
+
+.card:nth-child(odd){
+    animation:float 6s ease-in-out infinite;
+}
+
+.card:nth-child(even){
+    animation:float 7s ease-in-out infinite;
+}
+
+/* ==========================================
+   HOVER EFFECTS
+========================================== */
+
+.card:hover h3{
+    color:#7dd3fc;
+}
+
+.card:hover p{
+    color:#ffffff;
+}
+
+.quote blockquote:hover{
+    transform:scale(1.02);
+    transition:.3s ease;
+}
+
+/* ==========================================
+   TABLET
+========================================== */
+
+@media (max-width:992px){
+
+    header{
+        flex-direction:column;
+        gap:20px;
+        padding:20px;
+    }
+
+    nav{
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+
+    .goals-hero h2{
+        font-size:40px;
+    }
+
+    .goals-hero p{
+        font-size:18px;
+    }
+
+    .goal-cards{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+}
+
+/* ==========================================
+   MOBILE
+========================================== */
+
+@media (max-width:768px){
+
+    .logo{
+        font-size:26px;
+    }
+
+    nav{
+        gap:15px;
+    }
+
+    nav a{
+        font-size:15px;
+    }
+
+    .goals-hero{
+        margin:60px auto;
+    }
+
+    .goals-hero h2{
+        font-size:34px;
+    }
+
+    .goals-hero p{
+        font-size:17px;
+    }
+
+    .goal-cards{
+        grid-template-columns:1fr;
+        gap:20px;
+    }
+
+    .card{
+        padding:25px;
+    }
+
+    .quote blockquote{
+        font-size:20px;
+        padding:30px;
+    }
+
+}
+
+/* ==========================================
+   SMALL MOBILE
+========================================== */
+
+@media (max-width:480px){
+
+    header{
+        padding:15px;
+    }
+
+    .logo{
+        font-size:22px;
+    }
+
+    .goals-hero h2{
+        font-size:30px;
+    }
+
+    .goals-hero p{
+        font-size:16px;
+    }
+
+    .card{
+        padding:20px;
+    }
+
+    .card h3{
+        font-size:20px;
+    }
+
+    .card p{
+        font-size:15px;
+    }
+
+    .quote blockquote{
+        font-size:18px;
+        padding:25px;
+    }
+
+}
+
+/* ==========================================
+   SMOOTH TRANSITIONS
+========================================== */
+
+a,
+.card,
+blockquote{
+    transition:.3s ease;
+}

@@ -1,0 +1,278 @@
+/* ================================
+   WORK PAGE STYLING
+   ================================ */
+
+
+/* Work Hero Section */
+
+.work-hero {
+
+    width: 90%;
+    max-width: 1200px;
+
+    margin: 60px auto 30px;
+
+    text-align: center;
+
+}
+
+
+.work-hero h2 {
+
+    font-size: 42px;
+
+    margin-bottom: 20px;
+
+    color: #00aaff;
+
+}
+
+
+.work-hero p {
+
+    max-width: 800px;
+
+    margin: auto;
+
+    font-size: 18px;
+
+    line-height: 1.8;
+
+    color: #dcdcdc;
+
+}
+
+
+
+/* ================================
+   WORK CONTAINER
+   ================================ */
+
+
+.work-container {
+
+    width: 90%;
+
+    max-width: 1200px;
+
+    margin: 40px auto;
+
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 30px;
+
+}
+
+
+
+
+
+/* ================================
+   WORK CARDS
+   ================================ */
+
+
+.work-card {
+
+    background: rgba(255, 255, 255, 0.05);
+
+    border: 1px solid rgba(0, 170, 255, 0.3);
+
+    border-radius: 15px;
+
+    padding: 30px;
+
+
+    backdrop-filter: blur(10px);
+
+
+    transition: 0.3s ease;
+
+
+}
+
+
+
+
+
+.work-card:hover {
+
+    transform: translateY(-8px);
+
+    border-color: #00aaff;
+
+    box-shadow: 0 10px 30px rgba(0,170,255,0.25);
+
+}
+
+
+
+
+.work-card h3 {
+
+    color: #00aaff;
+
+    font-size: 25px;
+
+    margin-bottom: 15px;
+
+}
+
+
+
+
+.work-card h4 {
+
+    color: white;
+
+    margin-top: 25px;
+
+    margin-bottom: 10px;
+
+    font-size: 18px;
+
+}
+
+
+
+
+.work-card p {
+
+    color: #d8d8d8;
+
+    line-height: 1.7;
+
+    font-size: 16px;
+
+}
+
+
+
+
+
+/* ================================
+   LIST STYLING
+   ================================ */
+
+
+.work-card ul {
+
+    padding-left: 20px;
+
+}
+
+
+
+.work-card li {
+
+    color: #cccccc;
+
+    margin-bottom: 10px;
+
+    line-height: 1.5;
+
+}
+
+
+
+
+.work-card li::marker {
+
+    color: #00aaff;
+
+}
+
+
+
+
+
+/* ================================
+   FOOTER
+   ================================ */
+
+
+footer {
+
+    text-align: center;
+
+    padding: 30px;
+
+    margin-top: 50px;
+
+    color: #cccccc;
+
+}
+
+
+
+
+/* ================================
+   RESPONSIVE DESIGN
+   ================================ */
+
+
+
+@media (max-width: 900px) {
+
+
+    .work-container {
+
+        grid-template-columns: 1fr;
+
+    }
+
+
+    .work-hero h2 {
+
+        font-size: 34px;
+
+    }
+
+
+}
+
+
+
+
+
+@media (max-width: 600px) {
+
+
+    .work-hero {
+
+        margin-top: 40px;
+
+    }
+
+
+    .work-hero h2 {
+
+        font-size: 28px;
+
+    }
+
+
+    .work-hero p {
+
+        font-size: 15px;
+
+    }
+
+
+    .work-card {
+
+        padding: 20px;
+
+    }
+
+
+    .work-card h3 {
+
+        font-size: 21px;
+
+    }
+
+
+}
